@@ -1,0 +1,15 @@
+{
+  "name": "Normal Dad",
+  "short_name": "Normal Dad",
+  "description": "Protect the kid. Dodge the degeneracy. Collect the grace.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#f08a2a",
+  "theme_color": "#f6b73c",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

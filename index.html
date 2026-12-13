@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+  <meta name="theme-color" content="#f6b73c" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Normal Dad" />
+  <meta name="description" content="Normal Dad: protect the kid, dodge the degeneracy, collect the grace. A 3D endless runner." />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="./icons/icon-180.png" />
+  <link rel="icon" href="./icons/icon-192.png" />
+  <title>Normal Dad</title>
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <div id="hud" class="hidden">
+    <div class="hud-left">
+      <div class="pill score"><span id="score">0</span></div>
+      <div class="pill coins"><i class="coin-ico"></i><span id="coins">0</span></div>
+      <div id="hearts" class="hearts"></div>
+    </div>
+    <div class="hud-right">
+      <button id="pauseBtn" class="icon-btn" aria-label="Pause">II</button>
+    </div>
+    <div class="journey"><div class="journey-bar"><div id="journeyFill"></div></div><div class="journey-label"><span id="dist">0</span> / 2000 m &middot; Raise the kid right</div></div>
+    <div id="powers" class="powers"></div>
+    <div id="toast" class="toast"></div>
+  </div>
+
+  <div id="loading" class="screen">
+    <div class="logo"><span>NORMAL</span><span>DAD</span></div>
+    <div class="load-bar"><div id="loadFill"></div></div>
+    <p class="small">Loading&hellip;</p>
+  </div>
+
+  <div id="title" class="screen hidden">
+    <div class="logo"><span>NORMAL</span><span>DAD</span></div>
+    <h2>Protect the Kid. Stay Based.</h2>
+    <img class="hero" src="./sprites/dad.webp" alt="Normal Dad running" />
+    <button id="startBtn" class="big-btn">START RUNNING</button>
+    <p class="best">Best: <b id="bestTitle">0</b></p>
+    <div class="howto">
+      <div><b>Swipe &larr; &rarr;</b> / Arrows / A D &mdash; change lanes</div>
+      <div><b>Swipe &uarr;</b> / Up / W / Space &mdash; jump</div>
+      <div><b>Swipe &darr;</b> / Down / S &mdash; slide</div>
+    </div>
+    <p class="small">Dodge the degeneracy. Collect the grace.</p>
+    <div class="legend">
+      <span><img src="./sprites/rosary.webp" alt="">Rosary Shield</span>
+      <span><img src="./sprites/coffee.webp" alt="">Coffee Speed</span>
+      <span><img src="./sprites/books.webp" alt="">Library Force Field</span>
+      <span><img src="./sprites/confession.webp" alt="">Confession Grace</span>
+    </div>
+    <button id="muteBtn" class="text-btn">Sound: On</button>
+    <p class="small install">iPhone: Share &rarr; Add to Home Screen to play full screen.</p>
+  </div>
+
+  <div id="paused" class="screen hidden">
+    <h1>PAUSED</h1>
+    <button id="resumeBtn" class="big-btn">RESUME</button>
+    <button id="quitBtn" class="text-btn">Main Menu</button>
+  </div>
+
+  <div id="over" class="screen hidden">
+    <h1>GAME OVER</h1>
+    <h2 id="outcomeTitle">The Kid Grew Up Messed Up</h2>
+    <img id="outcomeImg" class="outcome-img" alt="" />
+    <p id="outcomeText"></p>
+    <div class="stats"><div>Score<b id="finalScore">0</b></div><div>Distance<b id="finalDist">0</b></div><div>Best<b id="finalBest">0</b></div></div>
+    <p id="newBest" class="new-best hidden">NEW BEST!</p>
+    <button id="retryBtn" class="big-btn">TRY AGAIN, DAD</button>
+    <button id="menuBtn" class="text-btn">Main Menu</button>
+  </div>
+
+  <div id="win" class="screen hidden">
+    <h1>YOU DID IT</h1>
+    <h2>The Kid Turned Out Right</h2>
+    <img class="hero" src="./sprites/rosary.webp" alt="" />
+    <p>Rosary in one hand. A pile of kids hanging off him. All smiling. You protected him.</p>
+    <div class="stats"><div>Score<b id="winScore">0</b></div><div>Best<b id="winBest">0</b></div></div>
+    <button id="againBtn" class="big-btn">RUN AGAIN</button>
+    <button id="winMenuBtn" class="text-btn">Main Menu</button>
+  </div>
+
+  <div id="rotate" class="rotate-hint">Best played in portrait</div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
